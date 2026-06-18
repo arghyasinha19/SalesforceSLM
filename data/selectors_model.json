@@ -1,0 +1,451 @@
+{
+  "object": "Account",
+  "recordTypes": [
+    {
+      "recordTypeId": "012000000000000AAA",
+      "selectors": [
+        {
+          "field": "Name",
+          "label": "Account Name",
+          "selectors": {
+            "primary": "*[name='Name']",
+            "fallback": "text='Account Name' >> xpath=ancestor::*[contains(@class, 'slds-form-element')]//input"
+          }
+        },
+        {
+          "field": "Type",
+          "label": "Account Type",
+          "selectors": {
+            "primary": "could not record",
+            "fallback": "could not record"
+          }
+        },
+        {
+          "field": "ParentId",
+          "label": "Parent Account ID",
+          "selectors": {
+            "primary": "could not record",
+            "fallback": "could not record"
+          }
+        },
+        {
+          "field": "BillingStreet",
+          "label": "Billing Street",
+          "selectors": {
+            "primary": "*[name='street'] >> nth=0",
+            "fallback": "text='Billing Street' >> xpath=ancestor::*[contains(@class, 'slds-form-element')]//textarea"
+          }
+        },
+        {
+          "field": "BillingCity",
+          "label": "Billing City",
+          "selectors": {
+            "primary": "*[name='city'] >> nth=0",
+            "fallback": "text='Billing City' >> xpath=ancestor::*[contains(@class, 'slds-form-element')]//input"
+          }
+        },
+        {
+          "field": "BillingState",
+          "label": "Billing State/Province",
+          "selectors": {
+            "primary": "*[name='province'] >> nth=0",
+            "fallback": "text='Billing State/Province' >> xpath=ancestor::*[contains(@class, 'slds-form-element')]//input"
+          }
+        },
+        {
+          "field": "BillingPostalCode",
+          "label": "Billing Zip/Postal Code",
+          "selectors": {
+            "primary": "*[name='postalCode'] >> nth=0",
+            "fallback": "text='Billing Zip/Postal Code' >> xpath=ancestor::*[contains(@class, 'slds-form-element')]//input"
+          }
+        },
+        {
+          "field": "BillingCountry",
+          "label": "Billing Country",
+          "selectors": {
+            "primary": "*[name='country'] >> nth=0",
+            "fallback": "text='Billing Country' >> xpath=ancestor::*[contains(@class, 'slds-form-element')]//input"
+          }
+        },
+        {
+          "field": "BillingStateCode",
+          "label": "Billing State/Province Code",
+          "selectors": {
+            "primary": "could not record",
+            "fallback": "could not record"
+          }
+        },
+        {
+          "field": "BillingCountryCode",
+          "label": "Billing Country Code",
+          "selectors": {
+            "primary": "could not record",
+            "fallback": "could not record"
+          }
+        },
+        {
+          "field": "BillingLatitude",
+          "label": "Billing Latitude",
+          "selectors": {
+            "primary": "could not record",
+            "fallback": "could not record"
+          }
+        },
+        {
+          "field": "BillingLongitude",
+          "label": "Billing Longitude",
+          "selectors": {
+            "primary": "could not record",
+            "fallback": "could not record"
+          }
+        },
+        {
+          "field": "BillingGeocodeAccuracy",
+          "label": "Billing Geocode Accuracy",
+          "selectors": {
+            "primary": "could not record",
+            "fallback": "could not record"
+          }
+        },
+        {
+          "field": "ShippingStreet",
+          "label": "Shipping Street",
+          "selectors": {
+            "primary": "*[name='street'] >> nth=0",
+            "fallback": "text='Shipping Street' >> xpath=ancestor::*[contains(@class, 'slds-form-element')]//textarea"
+          }
+        },
+        {
+          "field": "ShippingCity",
+          "label": "Shipping City",
+          "selectors": {
+            "primary": "*[name='city'] >> nth=0",
+            "fallback": "text='Shipping City' >> xpath=ancestor::*[contains(@class, 'slds-form-element')]//input"
+          }
+        },
+        {
+          "field": "ShippingState",
+          "label": "Shipping State/Province",
+          "selectors": {
+            "primary": "*[name='province'] >> nth=0",
+            "fallback": "text='Shipping State/Province' >> xpath=ancestor::*[contains(@class, 'slds-form-element')]//input"
+          }
+        },
+        {
+          "field": "ShippingPostalCode",
+          "label": "Shipping Zip/Postal Code",
+          "selectors": {
+            "primary": "*[name='postalCode'] >> nth=0",
+            "fallback": "text='Shipping Zip/Postal Code' >> xpath=ancestor::*[contains(@class, 'slds-form-element')]//input"
+          }
+        },
+        {
+          "field": "ShippingCountry",
+          "label": "Shipping Country",
+          "selectors": {
+            "primary": "*[name='country'] >> nth=0",
+            "fallback": "text='Shipping Country' >> xpath=ancestor::*[contains(@class, 'slds-form-element')]//input"
+          }
+        },
+        {
+          "field": "ShippingStateCode",
+          "label": "Shipping State/Province Code",
+          "selectors": {
+            "primary": "could not record",
+            "fallback": "could not record"
+          }
+        },
+        {
+          "field": "ShippingCountryCode",
+          "label": "Shipping Country Code",
+          "selectors": {
+            "primary": "could not record",
+            "fallback": "could not record"
+          }
+        },
+        {
+          "field": "ShippingLatitude",
+          "label": "Shipping Latitude",
+          "selectors": {
+            "primary": "could not record",
+            "fallback": "could not record"
+          }
+        },
+        {
+          "field": "ShippingLongitude",
+          "label": "Shipping Longitude",
+          "selectors": {
+            "primary": "could not record",
+            "fallback": "could not record"
+          }
+        },
+        {
+          "field": "ShippingGeocodeAccuracy",
+          "label": "Shipping Geocode Accuracy",
+          "selectors": {
+            "primary": "could not record",
+            "fallback": "could not record"
+          }
+        },
+        {
+          "field": "Phone",
+          "label": "Account Phone",
+          "selectors": {
+            "primary": "could not record",
+            "fallback": "could not record"
+          }
+        },
+        {
+          "field": "Fax",
+          "label": "Account Fax",
+          "selectors": {
+            "primary": "could not record",
+            "fallback": "could not record"
+          }
+        },
+        {
+          "field": "AccountNumber",
+          "label": "Account Number",
+          "selectors": {
+            "primary": "*[name='AccountNumber']",
+            "fallback": "text='Account Number' >> xpath=ancestor::*[contains(@class, 'slds-form-element')]//input"
+          }
+        },
+        {
+          "field": "Website",
+          "label": "Website",
+          "selectors": {
+            "primary": "*[name='Website']",
+            "fallback": "text='Website' >> xpath=ancestor::*[contains(@class, 'slds-form-element')]//input"
+          }
+        },
+        {
+          "field": "Sic",
+          "label": "SIC Code",
+          "selectors": {
+            "primary": "*[name='Sic']",
+            "fallback": "text='SIC Code' >> xpath=ancestor::*[contains(@class, 'slds-form-element')]//input"
+          }
+        },
+        {
+          "field": "Industry",
+          "label": "Industry",
+          "selectors": {
+            "primary": "*[aria-label='Industry'] >> nth=0",
+            "fallback": "text='Industry' >> xpath=ancestor::*[contains(@class, 'slds-form-element')]//button"
+          }
+        },
+        {
+          "field": "AnnualRevenue",
+          "label": "Annual Revenue",
+          "selectors": {
+            "primary": "*[name='AnnualRevenue']",
+            "fallback": "text='Annual Revenue' >> xpath=ancestor::*[contains(@class, 'slds-form-element')]//input"
+          }
+        },
+        {
+          "field": "NumberOfEmployees",
+          "label": "Employees",
+          "selectors": {
+            "primary": "*[name='NumberOfEmployees']",
+            "fallback": "text='Employees' >> xpath=ancestor::*[contains(@class, 'slds-form-element')]//input"
+          }
+        },
+        {
+          "field": "Ownership",
+          "label": "Ownership",
+          "selectors": {
+            "primary": "*[aria-label='Ownership'] >> nth=0",
+            "fallback": "text='Ownership' >> xpath=ancestor::*[contains(@class, 'slds-form-element')]//button"
+          }
+        },
+        {
+          "field": "TickerSymbol",
+          "label": "Ticker Symbol",
+          "selectors": {
+            "primary": "*[name='TickerSymbol']",
+            "fallback": "text='Ticker Symbol' >> xpath=ancestor::*[contains(@class, 'slds-form-element')]//input"
+          }
+        },
+        {
+          "field": "Description",
+          "label": "Account Description",
+          "selectors": {
+            "primary": "could not record",
+            "fallback": "could not record"
+          }
+        },
+        {
+          "field": "Rating",
+          "label": "Account Rating",
+          "selectors": {
+            "primary": "could not record",
+            "fallback": "could not record"
+          }
+        },
+        {
+          "field": "Site",
+          "label": "Account Site",
+          "selectors": {
+            "primary": "*[name='Site']",
+            "fallback": "text='Account Site' >> xpath=ancestor::*[contains(@class, 'slds-form-element')]//input"
+          }
+        },
+        {
+          "field": "OwnerId",
+          "label": "Owner ID",
+          "selectors": {
+            "primary": "could not record",
+            "fallback": "could not record"
+          }
+        },
+        {
+          "field": "Jigsaw",
+          "label": "Data.com Key",
+          "selectors": {
+            "primary": "could not record",
+            "fallback": "could not record"
+          }
+        },
+        {
+          "field": "CleanStatus",
+          "label": "Clean Status",
+          "selectors": {
+            "primary": "could not record",
+            "fallback": "could not record"
+          }
+        },
+        {
+          "field": "AccountSource",
+          "label": "Account Source",
+          "selectors": {
+            "primary": "could not record",
+            "fallback": "could not record"
+          }
+        },
+        {
+          "field": "DunsNumber",
+          "label": "D-U-N-S Number",
+          "selectors": {
+            "primary": "could not record",
+            "fallback": "could not record"
+          }
+        },
+        {
+          "field": "Tradestyle",
+          "label": "Tradestyle",
+          "selectors": {
+            "primary": "could not record",
+            "fallback": "could not record"
+          }
+        },
+        {
+          "field": "NaicsCode",
+          "label": "NAICS Code",
+          "selectors": {
+            "primary": "could not record",
+            "fallback": "could not record"
+          }
+        },
+        {
+          "field": "NaicsDesc",
+          "label": "NAICS Description",
+          "selectors": {
+            "primary": "could not record",
+            "fallback": "could not record"
+          }
+        },
+        {
+          "field": "YearStarted",
+          "label": "Year Started",
+          "selectors": {
+            "primary": "could not record",
+            "fallback": "could not record"
+          }
+        },
+        {
+          "field": "SicDesc",
+          "label": "SIC Description",
+          "selectors": {
+            "primary": "could not record",
+            "fallback": "could not record"
+          }
+        },
+        {
+          "field": "DandbCompanyId",
+          "label": "D&B Company ID",
+          "selectors": {
+            "primary": "could not record",
+            "fallback": "could not record"
+          }
+        },
+        {
+          "field": "OperatingHoursId",
+          "label": "Operating Hour ID",
+          "selectors": {
+            "primary": "could not record",
+            "fallback": "could not record"
+          }
+        },
+        {
+          "field": "CustomerPriority__c",
+          "label": "Customer Priority",
+          "selectors": {
+            "primary": "*[aria-label='Customer Priority'] >> nth=0",
+            "fallback": "text='Customer Priority' >> xpath=ancestor::*[contains(@class, 'slds-form-element')]//button"
+          }
+        },
+        {
+          "field": "SLA__c",
+          "label": "SLA",
+          "selectors": {
+            "primary": "*[aria-label='SLA'] >> nth=0",
+            "fallback": "text='SLA' >> xpath=ancestor::*[contains(@class, 'slds-form-element')]//button"
+          }
+        },
+        {
+          "field": "Active__c",
+          "label": "Active",
+          "selectors": {
+            "primary": "*[aria-label='Active'] >> nth=0",
+            "fallback": "text='Active' >> xpath=ancestor::*[contains(@class, 'slds-form-element')]//button"
+          }
+        },
+        {
+          "field": "NumberofLocations__c",
+          "label": "Number of Locations",
+          "selectors": {
+            "primary": "*[name='NumberofLocations__c']",
+            "fallback": "text='Number of Locations' >> xpath=ancestor::*[contains(@class, 'slds-form-element')]//input"
+          }
+        },
+        {
+          "field": "UpsellOpportunity__c",
+          "label": "Upsell Opportunity",
+          "selectors": {
+            "primary": "*[aria-label='Upsell Opportunity'] >> nth=0",
+            "fallback": "text='Upsell Opportunity' >> xpath=ancestor::*[contains(@class, 'slds-form-element')]//button"
+          }
+        },
+        {
+          "field": "SLASerialNumber__c",
+          "label": "SLA Serial Number",
+          "selectors": {
+            "primary": "*[name='SLASerialNumber__c']",
+            "fallback": "text='SLA Serial Number' >> xpath=ancestor::*[contains(@class, 'slds-form-element')]//input"
+          }
+        },
+        {
+          "field": "SLAExpirationDate__c",
+          "label": "SLA Expiration Date",
+          "selectors": {
+            "primary": "*[name='SLAExpirationDate__c']",
+            "fallback": "text='SLA Expiration Date' >> xpath=ancestor::*[contains(@class, 'slds-form-element')]//input"
+          }
+        }
+      ],
+      "dynamicMappings": []
+    }
+  ]
+}
